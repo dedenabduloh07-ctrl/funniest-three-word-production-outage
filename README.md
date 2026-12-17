@@ -1,9 +1,11 @@
 # The Funniest Three-Word Production Outage Alert
 
-Three words of production outage, one parenthetical confession: the button was shiny.
+Three words of production outage, one parenthetical confession:
+it was Friday, the intern had access, and the deploy button was,
+admittedly, very shiny. Postmortem to follow. It will not help.
 
-A make.fun bounty entry. `main.py` (Python standard library only) writes
-the entry to `/output/entry.txt`.
+A make.fun bounty entry. `main.py` (Python standard library only)
+writes the entry to `/output/entry.txt`.
 
 Bounty: https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318
 
